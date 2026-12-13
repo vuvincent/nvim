@@ -1,3 +1,6 @@
+-- Skip Python provider detection; no Python-based Neovim plugins are in use.
+vim.g.loaded_python3_provider = 0
+
 -- Ensure nvm node is in PATH for LSP servers when shell hasn't activated nvm
 local function setup_node_path()
   local nvm_data = vim.fn.expand '~/.local/share/nvm'
